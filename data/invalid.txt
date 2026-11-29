@@ -1,1 +1,11 @@
+F1-R1
+move F0-R1
+move F4-R2
+collect trainkey
+unlock 427
+board
+use fuse
+inspect extra
+status
+quit
 
