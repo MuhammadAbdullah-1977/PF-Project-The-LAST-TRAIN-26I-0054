@@ -1,11 +1,13 @@
 #ifndef UTIL_H
 #define UTIL_H
+#include "state.h"
 
-// Helper utilities for clamping, string comparisons, and screen control
-int clampInt(int val, int minVal, int maxVal);
-void trimWhitespace(char* str);
-bool stringEquals(const char* a, const char* b);
-void printHeader(const char* title);
-void clearScreen();
+int clampInt(int value,int low,int high);
+bool validRoom(int f,int r);
+bool parseRoom(const char* text,int& f,int& r);
+int findItem(const char* word);
+void resetState();
+int calculateScore(const bool flags[]);
+void recordAction(int action,int oldE,int oldT);
 
-#endif // UTIL_H
+#endif
