@@ -1,0 +1,74 @@
+THE LAST TRAIN - FINAL SESSION REPORT
+Result: VICTORY
+Score: 520
+Energy: 26
+Time: 5
+Room: F5-R2
+Emergency trips: 1
+Maximum score: 520
+Objectives:
+YES Master Key collected
+YES Clue 4 found
+YES Clue 2 found
+YES Clue 7 found
+YES Cabinet unlocked
+YES Train Key collected
+YES Fuse collected
+YES Fuse installed
+YES Lift Pass collected
+YES Lift 2 repaired
+YES Passenger rescued
+YES Cat Carrier collected
+YES Cat secured
+YES Train prepared and boarded
+YES Mission won
+NO  Mission failed
+Audit: accepted gameplay actions only; no timestamps.
+Codes: 1 move, 2 inspect, 3 collect, 4 use, 5 unlock, 6 board
+step action floor room deltaE deltaT energy time score
+1 3 4 2 -1 -1 99 49 0
+2 3 4 2 -1 -1 98 48 0
+3 1 4 1 -3 -2 95 46 0
+4 4 4 1 -1 -1 94 45 100
+5 1 5 1 -2 -1 92 44 100
+6 2 5 1 -1 -1 91 43 110
+7 1 5 2 -2 -1 89 42 110
+8 1 5 3 -2 -1 87 41 110
+9 3 5 3 -1 -1 86 40 110
+10 1 5 4 -3 -2 83 38 110
+11 3 5 4 0 15 83 53 110
+12 1 4 4 -4 -3 79 50 110
+13 1 4 3 -2 -1 77 49 110
+14 2 4 3 -1 -1 76 48 120
+15 1 4 4 -2 -1 74 47 120
+16 1 2 4 -4 -3 70 44 120
+17 1 2 3 -2 -1 68 43 120
+18 3 2 3 15 0 83 43 120
+19 1 1 2 -4 -3 79 40 120
+20 3 1 2 -1 -1 78 39 130
+21 1 1 1 -3 -2 75 37 130
+22 1 2 1 -2 -1 73 36 130
+23 1 3 1 -2 -1 71 35 130
+24 1 3 2 -2 -1 69 34 130
+25 2 3 2 -1 -1 68 33 140
+26 3 3 2 -1 -1 67 32 140
+27 1 3 3 -3 -2 64 30 140
+28 4 3 3 -1 -1 63 29 240
+29 1 3 4 -2 -1 61 28 240
+30 3 3 4 -1 -1 60 27 260
+31 4 3 4 -1 -1 59 26 280
+32 1 3 3 -2 -1 57 25 280
+33 1 3 2 -3 -2 54 23 280
+34 1 3 1 -2 -1 52 22 280
+35 1 2 1 -2 -1 50 21 280
+36 1 2 2 -2 -1 48 20 280
+37 1 2 3 -4 -3 44 17 280
+38 1 2 4 -2 -1 42 16 280
+39 1 5 4 -4 -3 38 13 280
+40 1 5 3 -3 -2 35 11 280
+41 1 5 2 -2 -1 33 10 280
+42 1 5 1 -2 -1 31 9 280
+43 5 5 1 -1 -1 30 8 310
+44 3 5 1 -1 -1 29 7 320
+45 1 5 2 -2 -1 27 6 320
+46 6 5 2 -1 -1 26 5 520
